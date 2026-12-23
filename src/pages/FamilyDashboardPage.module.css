@@ -1,0 +1,38 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--size-app-max-width);
+  min-height: 100dvh;
+  margin-inline: auto;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-section-gap);
+  padding: var(--space-section-gap) var(--space-screen-margin);
+}
+
+.previousDays {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.sectionTitle {
+  margin: 0;
+  font-family: var(--text-headline-sm-family);
+  font-size: var(--text-headline-sm-size);
+  font-weight: var(--text-headline-sm-weight);
+  line-height: var(--text-headline-sm-line-height);
+  letter-spacing: var(--text-headline-sm-letter-spacing);
+}
+
+.dayList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

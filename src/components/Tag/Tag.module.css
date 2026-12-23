@@ -1,0 +1,27 @@
+.tag {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: calc(var(--space-xs) / 2);
+  padding: calc(var(--space-xs) / 2) var(--space-sm);
+  border-radius: var(--radius-tag);
+  font-family: var(--text-label-md-family);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  letter-spacing: var(--text-label-md-letter-spacing);
+}
+
+.neutral {
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.neutral .icon {
+  color: var(--color-primary);
+}
+
+.success {
+  background: var(--color-success-container);
+  color: var(--color-on-success-container);
+}

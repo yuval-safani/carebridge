@@ -1,0 +1,43 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-card-padding);
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-touch-target);
+  height: var(--space-touch-target);
+  background: var(--color-secondary);
+  border-radius: var(--radius-full);
+  color: var(--color-primary);
+}
+
+.text {
+  flex: 1;
+  min-width: 0;
+}
+
+.title,
+.caregiver {
+  margin: 0;
+}
+
+.title {
+  font-family: var(--text-headline-sm-family);
+  font-size: var(--text-headline-sm-size);
+  font-weight: var(--text-headline-sm-weight);
+  line-height: var(--text-headline-sm-line-height);
+  letter-spacing: var(--text-headline-sm-letter-spacing);
+}
+
+.caregiver {
+  color: var(--color-text-muted);
+}
