@@ -1,0 +1,33 @@
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  font-family: 'Material Symbols Outlined';
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+.sm {
+  font-size: var(--size-icon-sm);
+}
+
+.md {
+  font-size: var(--size-icon-md);
+}
+
+.lg {
+  font-size: var(--size-icon-lg);
+}
+
+.filled {
+  font-variation-settings: 'FILL' 1;
+}

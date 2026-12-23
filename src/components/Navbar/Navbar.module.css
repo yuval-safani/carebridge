@@ -1,0 +1,174 @@
+.navbar {
+  display: flex;
+  width: 100%;
+}
+
+.page {
+  align-items: flex-start;
+  gap: var(--space-xs);
+  padding: var(--space-md) var(--space-screen-margin) 0;
+}
+
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs);
+  background: var(--color-surface);
+  border-block-end: var(--border-width) solid var(--color-outline-variant);
+}
+
+.text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.page .text {
+  gap: calc(var(--space-xs) / 2);
+}
+
+.title,
+.subtitle {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.title {
+  color: var(--color-text);
+}
+
+.subtitle {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--space-xs) / 2);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.family .title {
+  font-family: var(--text-headline-lg-family);
+  font-size: var(--text-headline-lg-size);
+  font-weight: var(--text-headline-lg-weight);
+  line-height: var(--text-headline-lg-line-height);
+  letter-spacing: var(--text-headline-lg-letter-spacing);
+}
+
+.family .subtitle {
+  font-family: var(--text-label-md-family);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  letter-spacing: var(--text-label-md-letter-spacing);
+}
+
+.caregiver .title {
+  font-family: var(--text-caregiver-headline-family);
+  font-size: var(--text-caregiver-headline-size);
+  font-weight: var(--text-caregiver-headline-weight);
+  line-height: var(--text-caregiver-headline-line-height);
+  letter-spacing: var(--text-caregiver-headline-letter-spacing);
+}
+
+.caregiver .subtitle {
+  font-family: var(--text-caregiver-body-family);
+  font-size: var(--text-caregiver-body-size);
+  font-weight: var(--text-caregiver-body-weight);
+  line-height: var(--text-caregiver-body-line-height);
+  letter-spacing: var(--text-caregiver-body-letter-spacing);
+}
+
+/* The white bar uses the smaller headline for both audiences. */
+.bar .title {
+  font-size: var(--text-headline-sm-size);
+  font-weight: var(--text-headline-sm-weight);
+  line-height: var(--text-headline-sm-line-height);
+  letter-spacing: var(--text-headline-sm-letter-spacing);
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: var(--space-touch-target);
+  height: var(--space-touch-target);
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.page .avatar {
+  border: var(--border-width-strong) solid var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.bar .avatar {
+  border: var(--border-width) solid var(--color-outline-variant);
+}
+
+.back,
+.language {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.back {
+  width: var(--space-touch-target);
+  height: var(--space-touch-target);
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-full);
+  transition: background-color var(--transition-state-change);
+}
+
+.back:hover {
+  background: var(--color-surface-muted);
+}
+
+.backIcon:dir(rtl) {
+  transform: scaleX(-1);
+}
+
+.language {
+  gap: var(--space-xs);
+  min-height: var(--space-touch-target);
+  padding: 0 var(--space-sm);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-outline);
+  border-radius: var(--radius-input);
+  font-family: var(--font-caregiver);
+  font-size: var(--text-label-lg-size);
+  font-weight: var(--text-label-lg-weight);
+  line-height: var(--text-label-lg-line-height);
+  transition: border-color var(--transition-state-change);
+}
+
+.language:hover {
+  border-color: var(--color-primary);
+}
+
+.back:focus-visible,
+.language:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-primary);
+  outline-offset: var(--border-width-strong);
+}
+
+.tealIcon {
+  color: var(--color-primary);
+}
+
+.mutedIcon {
+  color: var(--color-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .back,
+  .language {
+    transition: none;
+  }
+}

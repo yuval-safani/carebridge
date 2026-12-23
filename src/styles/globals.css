@@ -108,6 +108,22 @@
   --radius-input: 24px;
   --radius-tag: 24px;
   --radius-full: 9999px;
+
+  /* Sizes and borders */
+  --size-icon-sm: 16px;
+  --size-icon-md: 20px;
+  --size-icon-lg: 24px;
+  --size-dot: 10px;
+  --size-app-max-width: 448px;
+  --border-width: 1px;
+  --border-width-strong: 2px;
+
+  /* Elevation */
+  --shadow-card: 0 2px 10px rgba(31, 41, 51, 0.06);
+  --shadow-nav: 0 -2px 10px rgba(31, 41, 51, 0.04);
+
+  /* Motion */
+  --transition-state-change: 150ms ease-out;
 }
 
 *,
