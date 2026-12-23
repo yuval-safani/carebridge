@@ -1,0 +1,24 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--size-app-max-width);
+  min-height: 100dvh;
+  margin-inline: auto;
+}
+
+.thread,
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.thread {
+  padding: var(--space-section-gap) var(--space-screen-margin);
+}
+
+.messages {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

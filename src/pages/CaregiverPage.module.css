@@ -1,0 +1,15 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--size-app-max-width);
+  min-height: 100dvh;
+  margin-inline: auto;
+  font-family: var(--font-caregiver);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-section-gap);
+  padding: var(--space-section-gap) var(--space-screen-margin);
+}

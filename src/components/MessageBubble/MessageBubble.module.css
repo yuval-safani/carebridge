@@ -1,0 +1,104 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-xs) / 2);
+  width: fit-content;
+  max-width: 82%;
+}
+
+.own {
+  margin-inline-end: auto;
+}
+
+.received {
+  margin-inline-start: auto;
+}
+
+.bubble {
+  padding: var(--space-card-padding);
+  border-radius: var(--radius-card);
+}
+
+.own .bubble {
+  background: var(--color-secondary);
+  color: var(--color-on-secondary);
+}
+
+.received .bubble {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  color: var(--color-on-surface);
+}
+
+.text {
+  margin: 0;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+/* The negative margin lets the 48px touch target reach the bubble's bottom edge. */
+.translation {
+  margin-block: var(--space-xs) calc(var(--space-card-padding) * -1);
+  border-block-start: var(--border-width) solid var(--color-outline-variant);
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--space-xs) / 2);
+  min-height: var(--space-touch-target);
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-button);
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: color var(--transition-state-change);
+}
+
+.toggle:hover {
+  color: var(--color-primary-hover);
+}
+
+.toggle:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-primary);
+}
+
+.toggleLabel {
+  text-decoration: underline;
+  text-underline-offset: var(--border-width-strong);
+}
+
+.toggle,
+.meta {
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  letter-spacing: var(--text-label-md-letter-spacing);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--space-xs) / 2);
+  padding: 0 calc(var(--space-xs) / 2);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.received .meta {
+  justify-content: flex-end;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--space-xs) / 2);
+  color: var(--color-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toggle {
+    transition: none;
+  }
+}

@@ -1,8 +1,9 @@
+import { Link } from 'react-router'
 import Icon from '../Icon/Icon.jsx'
 import Tag from '../Tag/Tag.jsx'
 import styles from './TodayReportCard.module.css'
 
-function TodayReportCard({ time, summary, tags, href }) {
+function TodayReportCard({ time, summary, tags, to }) {
   return (
     <article className={styles.card}>
       <header className={styles.header}>
@@ -21,10 +22,10 @@ function TodayReportCard({ time, summary, tags, href }) {
         ))}
       </ul>
 
-      <a className={styles.link} href={href}>
+      <Link className={styles.link} to={to}>
         <span>לסיכום המלא</span>
         <Icon name="chevron_left" size="md" />
-      </a>
+      </Link>
     </article>
   )
 }

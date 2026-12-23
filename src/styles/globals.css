@@ -113,6 +113,7 @@
   --size-icon-sm: 16px;
   --size-icon-md: 20px;
   --size-icon-lg: 24px;
+  --size-icon-xl: 48px;
   --size-dot: 10px;
   --size-app-max-width: 448px;
   --border-width: 1px;
@@ -124,6 +125,7 @@
 
   /* Motion */
   --transition-state-change: 150ms ease-out;
+  --animation-record-pulse: 1200ms ease-in-out;
 }
 
 *,

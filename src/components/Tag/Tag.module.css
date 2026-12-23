@@ -5,7 +5,7 @@
   gap: calc(var(--space-xs) / 2);
   padding: calc(var(--space-xs) / 2) var(--space-sm);
   border-radius: var(--radius-tag);
-  font-family: var(--text-label-md-family);
+  font-family: inherit;
   font-size: var(--text-label-md-size);
   font-weight: var(--text-label-md-weight);
   line-height: var(--text-label-md-line-height);
@@ -24,4 +24,9 @@
 .success {
   background: var(--color-success-container);
   color: var(--color-on-success-container);
+}
+
+.accent {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
 }

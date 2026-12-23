@@ -28,6 +28,10 @@
   font-size: var(--size-icon-lg);
 }
 
+.xl {
+  font-size: var(--size-icon-xl);
+}
+
 .filled {
   font-variation-settings: 'FILL' 1;
 }

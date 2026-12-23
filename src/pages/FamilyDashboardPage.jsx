@@ -1,3 +1,4 @@
+import Button from '../components/Button/Button.jsx'
 import DayCard from '../components/DayCard/DayCard.jsx'
 import Footer from '../components/Footer/Footer.jsx'
 import Navbar from '../components/Navbar/Navbar.jsx'
@@ -29,6 +30,11 @@ function FamilyDashboardPage() {
             ))}
           </ul>
         </section>
+
+        {/* Demo only: a quick way to see the caregiver's side. */}
+        <Button variant="secondary" icon="swap_horiz" to="/caregiver">
+          מעבר למסך המטפלת
+        </Button>
       </main>
 
       <Footer activeItem="home" hasUnreadMessages />

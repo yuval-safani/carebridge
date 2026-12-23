@@ -20,26 +20,26 @@ export const familyDashboard = {
       { icon: 'medication', label: 'תרופות' },
       { icon: 'sentiment_satisfied', label: 'מצב רוח: טוב', tone: 'success' },
     ],
-    href: '#full-summary',
+    to: '/day',
   },
   previousDays: [
     {
       day: 'אתמול',
       date: '15 בדצמבר',
       summary: 'אכל טוב בארוחת הערב, לקח תרופות בזמן וישן בשלווה.',
-      href: '#report-dec-15',
+      to: '/day',
     },
     {
       day: 'יום שני',
       date: '14 בדצמבר',
       summary: 'ביקור שגרתי רגוע, שתה הרבה מים וצפה בחדשות אחר הצהריים.',
-      href: '#report-dec-14',
+      to: '/day',
     },
     {
       day: 'יום ראשון',
       date: '13 בדצמבר',
       summary: 'יום שקט ונעים, שוחח בטלפון עם הנכדים לפני השינה.',
-      href: '#report-dec-13',
+      to: '/day',
     },
   ],
 }

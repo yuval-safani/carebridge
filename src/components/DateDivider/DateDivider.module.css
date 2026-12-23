@@ -1,0 +1,15 @@
+.divider {
+  display: flex;
+  justify-content: center;
+}
+
+.label {
+  padding: calc(var(--space-xs) / 2) var(--space-sm);
+  background: var(--color-surface-muted);
+  border-radius: var(--radius-tag);
+  color: var(--color-on-surface-muted);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  letter-spacing: var(--text-label-md-letter-spacing);
+}

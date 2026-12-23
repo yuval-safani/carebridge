@@ -29,6 +29,7 @@
   border: none;
   border-radius: var(--radius-button);
   color: var(--color-text-muted);
+  text-decoration: none;
   cursor: pointer;
   transition: color var(--transition-state-change);
 }
