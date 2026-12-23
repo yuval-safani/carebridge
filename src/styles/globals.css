@@ -1,0 +1,135 @@
+/* Design tokens from DESIGN.md. Keep the two files in sync. */
+:root {
+  /* Colors */
+  --color-primary: #2a716c;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #00504c;
+  --color-primary-container: #e3f1ef;
+  --color-on-primary-container: #1f2933;
+  --color-secondary: #e3f1ef;
+  --color-on-secondary: #1f2933;
+  --color-accent: #e8954a;
+  --color-on-accent: #1f2933;
+  --color-accent-soft: #ffede2;
+  --color-on-accent-soft: #2e1500;
+  --color-background: #f7f5f0;
+  --color-on-background: #1f2933;
+  --color-surface: #ffffff;
+  --color-on-surface: #1f2933;
+  --color-surface-muted: #f2f1ec;
+  --color-on-surface-muted: #555f6b;
+  --color-text: #1f2933;
+  --color-text-muted: #5f6b76;
+  --color-outline: #91918d;
+  --color-outline-variant: #e4e2dd;
+  --color-success: #2e7d4f;
+  --color-on-success: #ffffff;
+  --color-success-container: #e3f3e8;
+  --color-on-success-container: #00210f;
+  --color-error: #b3261e;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffedea;
+  --color-on-error-container: #410001;
+
+  /* Font families */
+  --font-family: 'Heebo', sans-serif;
+  --font-caregiver: 'Noto Sans', sans-serif;
+
+  /* Text styles */
+  --text-headline-lg-family: var(--font-family);
+  --text-headline-lg-size: 24px;
+  --text-headline-lg-weight: 700;
+  --text-headline-lg-line-height: 30px;
+  --text-headline-lg-letter-spacing: -0.2px;
+
+  --text-headline-sm-family: var(--font-family);
+  --text-headline-sm-size: 20px;
+  --text-headline-sm-weight: 600;
+  --text-headline-sm-line-height: 26px;
+  --text-headline-sm-letter-spacing: 0px;
+
+  --text-body-md-family: var(--font-family);
+  --text-body-md-size: 16px;
+  --text-body-md-weight: 400;
+  --text-body-md-line-height: 24px;
+  --text-body-md-letter-spacing: 0px;
+
+  --text-body-strong-family: var(--font-family);
+  --text-body-strong-size: 16px;
+  --text-body-strong-weight: 600;
+  --text-body-strong-line-height: 24px;
+  --text-body-strong-letter-spacing: 0px;
+
+  --text-label-lg-family: var(--font-family);
+  --text-label-lg-size: 16px;
+  --text-label-lg-weight: 600;
+  --text-label-lg-line-height: 24px;
+  --text-label-lg-letter-spacing: 0px;
+
+  --text-label-md-family: var(--font-family);
+  --text-label-md-size: 14px;
+  --text-label-md-weight: 500;
+  --text-label-md-line-height: 20px;
+  --text-label-md-letter-spacing: 0.1px;
+
+  --text-caregiver-headline-family: var(--font-caregiver);
+  --text-caregiver-headline-size: 24px;
+  --text-caregiver-headline-weight: 700;
+  --text-caregiver-headline-line-height: 32px;
+  --text-caregiver-headline-letter-spacing: 0px;
+
+  --text-caregiver-body-family: var(--font-caregiver);
+  --text-caregiver-body-size: 16px;
+  --text-caregiver-body-weight: 400;
+  --text-caregiver-body-line-height: 24px;
+  --text-caregiver-body-letter-spacing: 0px;
+
+  --text-caregiver-label-family: var(--font-caregiver);
+  --text-caregiver-label-size: 14px;
+  --text-caregiver-label-weight: 500;
+  --text-caregiver-label-line-height: 20px;
+  --text-caregiver-label-letter-spacing: 0px;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-card-padding: 16px;
+  --space-screen-margin: 16px;
+  --space-section-gap: 24px;
+  --space-touch-target: 48px;
+  --space-record-button: 120px;
+
+  /* Radius */
+  --radius-default: 12px;
+  --radius-card: 12px;
+  --radius-button: 12px;
+  --radius-input: 24px;
+  --radius-tag: 24px;
+  --radius-full: 9999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--text-body-md-family);
+  font-size: var(--text-body-md-size);
+  font-weight: var(--text-body-md-weight);
+  line-height: var(--text-body-md-line-height);
+  letter-spacing: var(--text-body-md-letter-spacing);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
