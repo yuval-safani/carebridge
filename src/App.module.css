@@ -1,0 +1,6 @@
+/* Full-height column: each page fills the space under the demo switch. */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}

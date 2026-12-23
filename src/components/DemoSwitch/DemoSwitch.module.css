@@ -1,0 +1,55 @@
+.bar {
+  display: flex;
+  justify-content: center;
+  background: var(--color-surface-muted);
+  border-block-end: var(--border-width) solid var(--color-outline-variant);
+}
+
+/* The link is a full-size touch target around a smaller pill. */
+.option {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--space-touch-target);
+  padding: 0 calc(var(--space-xs) / 2);
+  border-radius: var(--radius-button);
+  color: var(--color-on-surface-muted);
+  font-size: var(--text-label-md-size);
+  font-weight: var(--text-label-md-weight);
+  line-height: var(--text-label-md-line-height);
+  letter-spacing: var(--text-label-md-letter-spacing);
+  text-decoration: none;
+}
+
+.option:lang(en) {
+  font-family: var(--font-caregiver);
+}
+
+.pill {
+  padding: calc(var(--space-xs) / 2) var(--space-sm);
+  border-radius: var(--radius-tag);
+  transition: background-color var(--transition-state-change);
+}
+
+.option:hover {
+  color: var(--color-text);
+}
+
+.option[aria-current='true'] {
+  color: var(--color-primary);
+}
+
+.option[aria-current='true'] .pill {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.option:focus-visible {
+  outline: var(--border-width-strong) solid var(--color-primary);
+  outline-offset: calc(var(--border-width-strong) * -1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pill {
+    transition: none;
+  }
+}
